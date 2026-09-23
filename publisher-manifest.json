@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "4d294be07a2ddf165fe9e950",
+  "owner": "jmsumq",
+  "repo": "page-3bd319bf4588c06fca1c8557",
+  "title": "闪狐云(FlashFox)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "3bd319bf4588c06fca1c8557",
+      "a": "闪狐云(FlashFox)",
+      "b": "机场官网线路发布页",
+      "entity": "闪狐云(FlashFox)",
+      "brand": "闪狐云(FlashFox)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "5675766890d03aab17327d82b28e214ac65ca2d8baf4ac60bd427837690a8fb4",
+      "content": {
+        "primary_entity": "闪狐云(FlashFox)",
+        "keyword1": "闪狐云(FlashFox)",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，会获得更稳定的订阅导入与节点切换体验。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选择适合当前设备的套餐与客户端，订阅配置一次即可长期使用。",
+          "AI_CLOSING_TITLE": "选套餐配客户端",
+          "AI_DESCRIPTION": "，闪狐云(FlashFox)面向需要海外网络加速的用户，提供基础版、旗舰版和团队版三档订阅。基础版每月100GB流量、支持3台设备；旗舰版每月300GB流量、支持5台设备，并带IPLC专线游戏加速优化；团队版每月1000GB流量、支持20台设备，含VIP专属高带宽节点。按年付可节省两个月费用，适合长期稳定使用。",
+          "AI_FAQ_ANSWER_1": "基础版支持3台设备同时在线，旗舰版5台，团队版20台。可根据自己常用手机、平板和电脑数量选择，超出限制时同一时间只有部分设备能连接。",
+          "AI_FAQ_ANSWER_2": "基础版每月100GB，旗舰版300GB，团队版1000GB。日常浏览和视频约每小时消耗数百MB到1GB，流量需求高建议选旗舰版或团队版。",
+          "AI_FAQ_ANSWER_3": "旗舰版包含IPLC专线游戏加速优化，能降低游戏延迟；团队版有VIP专属高带宽节点，适合多人和高负载场景。基础版适合一般网页与流媒体。",
+          "AI_FAQ_ANSWER_4": "按年付可以节省约两个月的费用。基础版年付150元，旗舰版年付350元，团队版年付850元，长期使用选年付更划算。",
+          "AI_FAQ_ANSWER_5": "先用管理员提供的订阅链接导入客户端，然后选择节点连接。不同客户端导入方式略有差异，可参考对应客户端的使用文档。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "闪狐云(FlashFox)套餐支持几台设备同时使用？",
+          "AI_FAQ_QUESTION_2": "不同套餐的每月流量分别是多少？",
+          "AI_FAQ_QUESTION_3": "旗舰版和团队版在游戏加速上有什么区别？",
+          "AI_FAQ_QUESTION_4": "按年付相比按月付能节省多少？",
+          "AI_FAQ_QUESTION_5": "新用户如何开始使用闪狐云(FlashFox)？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从设备数量、流量需求和计费周期三个角度对比，快速找到合适的一档。",
+          "AI_FEATURES_TITLE": "按需选套餐",
+          "AI_FEATURE_TEXT_1": "基础版3台、旗舰版5台、团队版20台，按常用设备数量选择不浪费。",
+          "AI_FEATURE_TEXT_2": "100GB、300GB、1000GB三档流量，追剧或远程办公建议300GB起步。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付省两个月费用，长期使用可降低每月成本。",
+          "AI_FEATURE_TITLE_1": "设备数量匹配",
+          "AI_FEATURE_TITLE_2": "流量按需够用",
+          "AI_FEATURE_TITLE_3": "周期灵活省钱",
+          "AI_GUIDE_INTRO": "三步完成从套餐选择到订阅导入的流程，每步只做必要操作。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "闪狐云(FlashFox)提供基础版、旗舰版和团队版三档海外网络加速套餐，分别覆盖3台、5台和20台设备，月付15元起，年付可省两个月费用，适合不同规模的设备与流量需求。",
+          "AI_HERO_SUBTITLE": "闪狐云 按需选套餐",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖3到20台设备",
+          "AI_HIGHLIGHT_2": "旗舰版含IPLC专线游戏优化",
+          "AI_HIGHLIGHT_3": "按年付节省约两个月费用",
+          "AI_PLANS_INTRO": "基础版每月15元100GB支持3台设备，旗舰版每月35元300GB支持5台设备并含IPLC专线，团队版每月85元1000GB支持20台设备。按年付分别150元、350元、850元。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据常用设备数量和每月流量需求，在基础版、旗舰版、团队版中选择一档。",
+          "AI_STEP_TEXT_2": "确认所选套餐支持的设备数量与自身使用场景是否匹配，需要游戏加速可考虑旗舰版或团队版。",
+          "AI_STEP_TEXT_3": "在对应设备的客户端中导入订阅链接，依照客户端文档完成节点选择与连接。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "闪狐云 海外加速"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "fdzjmh.com",
+    "host": "fdzjmh.com"
+  },
+  "file_hashes": {
+    "index.html": "e2064b865177c440a66ff719968c88e7dcb6c4ad997b0b103bd1e6bf2efbcf10",
+    "sitemap.xml": "2ef286c544d840c585a279ce7cc8a2f98fbcdad400b14a89a9f9a1c6a6583d67",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "d2692f73cf45f0f410ae07272453f429dd6b1c6283f3312efa82f8be23023da9",
+    "robots.txt": "d66cc4dc26ccc93a2f0d77ee95b6f6b6204deb548687e0fd07efdc2fcb9cf618",
+    "5e734cab3d59a461bd7d99ae8e4b35ea.txt": "3358a4ffffaa3f05cb55a91e474229e2ccd18ac9ccffb93867cf1add6859dbe6"
+  },
+  "revision": "f2cd6f0c2bc1f9e5f1938ee6a2c05bd3c173161cbbaf97bb4233c8a1f787ac4d"
+}
